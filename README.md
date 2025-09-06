@@ -22,6 +22,14 @@ A companion platform to GetThis.Money that showcases trending business ideas fro
 - **Revenue Projections**: Display potential earnings for each business idea
 - **Mobile-First Design**: Fully responsive across all devices
 
+### 🎨 Dynamic Theme System
+- **7 Built-in Themes**: Multiple color schemes including Ocean, Sunset, Forest, Purple Rain, Midnight, and Neon
+- **Live Theme Switching**: Instant theme changes with smooth transitions
+- **Persistent Preferences**: Automatic theme preference saving in localStorage
+- **System Theme Detection**: Auto-switches based on user's system dark/light mode preference
+- **Developer API**: Programmatic theme switching and custom theme creation
+- **Mobile Optimized**: Touch-friendly theme switcher with responsive design
+
 ## 🏗️ Architecture
 
 ### Frontend
@@ -85,6 +93,9 @@ php -S localhost:8000
 
 5. **Access the site**
 Open `http://localhost:8000` in your browser
+
+6. **Try the theme switcher demo**
+Open `http://localhost:8000/theme-demo.html` to see the interactive theme system
 
 ### Environment Configuration
 
@@ -151,7 +162,13 @@ getthis.world/
 │   └── endpoints/        # API endpoints
 ├── assets/               # Static assets
 │   ├── css/             # Stylesheets
+│   │   ├── main.css     # Main styles with glassmorphism
+│   │   ├── components.css # UI component styles
+│   │   └── themes.css   # Dynamic theme system
 │   ├── js/              # JavaScript files
+│   │   ├── main.js      # Core functionality
+│   │   ├── showcase.js  # Showcase page logic
+│   │   └── theme-switcher.js # Dynamic theme switching
 │   └── images/          # Images and media
 ├── templates/            # PHP templates
 │   ├── home.php         # Homepage
@@ -159,6 +176,7 @@ getthis.world/
 │   └── collaborate.php  # Collaboration platform
 ├── sql/                 # Database scripts
 ├── public/              # Public files
+├── theme-demo.html      # Interactive theme switcher demo
 └── deploy-aws.sh        # AWS deployment script
 ```
 
@@ -180,12 +198,48 @@ getthis.world/
 - `POST /api/sync/ideas` - Sync from GetThis.Money
 - `POST /api/sync/stats` - Sync collaboration stats back
 
+### Theme Switcher API (JavaScript)
+```javascript
+// Switch to a theme
+setTheme('ocean');
+
+// Get current theme
+const currentTheme = getCurrentTheme();
+
+// Add custom theme
+addCustomTheme('myBrand', {
+    name: 'My Brand',
+    icon: '🚀',
+    primary: '#ff0080',
+    secondary: '#00ff80',
+    accent: '#8000ff'
+});
+
+// Listen for theme changes
+document.addEventListener('themeChanged', (e) => {
+    console.log('Theme changed:', e.detail.theme);
+});
+```
+
 ## 🎨 Design System
 
-### Colors
+### Dynamic Theme System
+The platform features a comprehensive theme system with 7 built-in themes:
+
+#### Default Theme
 - **Primary Blue**: `#3B82F6`
 - **Secondary Purple**: `#8B5CF6`
 - **Accent Pink**: `#EC4899`
+
+#### Available Themes
+- **Ocean Breeze** 🌊: Blues and teals for a calm, professional look
+- **Sunset Glow** 🌅: Warm oranges and pinks for energy and creativity
+- **Forest Green** 🌲: Natural greens for eco-friendly and sustainable vibes
+- **Purple Rain** 🟣: Rich purples for luxury and sophistication
+- **Midnight Sky** 🌙: Dark blues for night mode and focus
+- **Neon Cyber** ⚡: Bright neon colors for tech and gaming aesthetics
+
+#### System Colors
 - **Success Green**: `#22C55E`
 - **Warning Orange**: `#F59E0B`
 - **Error Red**: `#EF4444`

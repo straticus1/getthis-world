@@ -112,6 +112,7 @@ switch ($page) {
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/themes.css?v=<?php echo filemtime('assets/css/themes.css'); ?>">
     <link rel="stylesheet" href="assets/css/main.css?v=<?php echo filemtime('assets/css/main.css'); ?>">
     <link rel="stylesheet" href="assets/css/components.css?v=<?php echo filemtime('assets/css/components.css'); ?>">
     
@@ -242,6 +243,7 @@ switch ($page) {
     <!-- JavaScript -->
     <script src="assets/js/main.js?v=<?php echo filemtime('assets/js/main.js'); ?>"></script>
     <script src="assets/js/showcase.js?v=<?php echo filemtime('assets/js/showcase.js'); ?>"></script>
+    <script src="assets/js/theme-switcher.js?v=<?php echo filemtime('assets/js/theme-switcher.js'); ?>"></script>
     
     <!-- Analytics (Production Only) -->
     <?php if ($_SERVER['HTTP_HOST'] !== 'localhost' && !in_array($_SERVER['HTTP_HOST'], ['127.0.0.1', '::1'])): ?>

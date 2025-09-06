@@ -1,0 +1,329 @@
+/**
+ * GetThis.World Theme System
+ * Author: Ryan Coleman <coleman.ryan@gmail.com>
+ * 
+ * Customizable color themes for the platform
+ * Import this file AFTER main.css to override colors
+ */
+
+/* ===============================
+   CSS CUSTOM PROPERTIES (VARIABLES)
+   =============================== */
+
+:root {
+    /* Primary Brand Colors */
+    --color-primary: #3b82f6;      /* Blue */
+    --color-primary-dark: #2563eb;
+    --color-primary-light: #60a5fa;
+    
+    /* Secondary Brand Colors */
+    --color-secondary: #8b5cf6;    /* Purple */
+    --color-secondary-dark: #7c3aed;
+    --color-secondary-light: #a78bfa;
+    
+    /* Accent Colors */
+    --color-accent: #ec4899;       /* Pink */
+    --color-accent-dark: #db2777;
+    --color-accent-light: #f472b6;
+    
+    /* Status Colors */
+    --color-success: #22c55e;      /* Green */
+    --color-success-dark: #16a34a;
+    --color-warning: #f59e0b;      /* Orange */
+    --color-warning-dark: #d97706;
+    --color-error: #ef4444;        /* Red */
+    --color-error-dark: #dc2626;
+    --color-info: #06b6d4;         /* Cyan */
+    --color-info-dark: #0891b2;
+    
+    /* Neutral Colors */
+    --color-white: #ffffff;
+    --color-gray-50: #f9fafb;
+    --color-gray-100: #f3f4f6;
+    --color-gray-200: #e5e7eb;
+    --color-gray-300: #d1d5db;
+    --color-gray-400: #9ca3af;
+    --color-gray-500: #6b7280;
+    --color-gray-600: #4b5563;
+    --color-gray-700: #374151;
+    --color-gray-800: #1f2937;
+    --color-gray-900: #111827;
+    --color-black: #000000;
+    
+    /* Background Gradients */
+    --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    --gradient-secondary: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-accent) 100%);
+    --gradient-success: linear-gradient(135deg, var(--color-success) 0%, var(--color-info) 100%);
+    --gradient-background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 50%, #9333ea 100%);
+    
+    /* Text Gradients */
+    --gradient-text: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 50%, var(--color-accent) 100%);
+    
+    /* Glass Effect */
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-hover: rgba(255, 255, 255, 0.08);
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* ===============================
+   THEME VARIANTS
+   =============================== */
+
+/* Ocean Theme */
+[data-theme="ocean"] {
+    --color-primary: #0ea5e9;      /* Sky Blue */
+    --color-primary-dark: #0284c7;
+    --color-primary-light: #38bdf8;
+    --color-secondary: #06b6d4;    /* Cyan */
+    --color-secondary-dark: #0891b2;
+    --color-secondary-light: #22d3ee;
+    --color-accent: #10b981;       /* Emerald */
+    --color-accent-dark: #059669;
+    --color-accent-light: #34d399;
+    --gradient-background: linear-gradient(135deg, #0c4a6e 0%, #155e75 50%, #164e63 100%);
+}
+
+/* Sunset Theme */
+[data-theme="sunset"] {
+    --color-primary: #f59e0b;      /* Amber */
+    --color-primary-dark: #d97706;
+    --color-primary-light: #fbbf24;
+    --color-secondary: #ec4899;    /* Pink */
+    --color-secondary-dark: #db2777;
+    --color-secondary-light: #f472b6;
+    --color-accent: #ef4444;       /* Red */
+    --color-accent-dark: #dc2626;
+    --color-accent-light: #f87171;
+    --gradient-background: linear-gradient(135deg, #92400e 0%, #be185d 50%, #991b1b 100%);
+}
+
+/* Forest Theme */
+[data-theme="forest"] {
+    --color-primary: #22c55e;      /* Green */
+    --color-primary-dark: #16a34a;
+    --color-primary-light: #4ade80;
+    --color-secondary: #84cc16;    /* Lime */
+    --color-secondary-dark: #65a30d;
+    --color-secondary-light: #a3e635;
+    --color-accent: #eab308;       /* Yellow */
+    --color-accent-dark: #ca8a04;
+    --color-accent-light: #facc15;
+    --gradient-background: linear-gradient(135deg, #14532d 0%, #365314 50%, #713f12 100%);
+}
+
+/* Purple Rain Theme */
+[data-theme="purple-rain"] {
+    --color-primary: #8b5cf6;      /* Violet */
+    --color-primary-dark: #7c3aed;
+    --color-primary-light: #a78bfa;
+    --color-secondary: #a855f7;    /* Purple */
+    --color-secondary-dark: #9333ea;
+    --color-secondary-light: #c084fc;
+    --color-accent: #ec4899;       /* Pink */
+    --color-accent-dark: #db2777;
+    --color-accent-light: #f472b6;
+    --gradient-background: linear-gradient(135deg, #581c87 0%, #7e22ce 50%, #be185d 100%);
+}
+
+/* Midnight Theme */
+[data-theme="midnight"] {
+    --color-primary: #06b6d4;      /* Cyan */
+    --color-primary-dark: #0891b2;
+    --color-primary-light: #22d3ee;
+    --color-secondary: #6366f1;    /* Indigo */
+    --color-secondary-dark: #4f46e5;
+    --color-secondary-light: #818cf8;
+    --color-accent: #f472b6;       /* Pink */
+    --color-accent-dark: #ec4899;
+    --color-accent-light: #f9a8d4;
+    --gradient-background: linear-gradient(135deg, #0c1426 0%, #1e1b4b 50%, #581c87 100%);
+}
+
+/* Neon Theme */
+[data-theme="neon"] {
+    --color-primary: #00ff88;      /* Neon Green */
+    --color-primary-dark: #00cc6a;
+    --color-primary-light: #33ffaa;
+    --color-secondary: #00ccff;    /* Neon Blue */
+    --color-secondary-dark: #0099cc;
+    --color-secondary-light: #33d4ff;
+    --color-accent: #ff0088;       /* Neon Pink */
+    --color-accent-dark: #cc0066;
+    --color-accent-light: #ff33aa;
+    --gradient-background: linear-gradient(135deg, #001122 0%, #003344 50%, #220033 100%);
+    --glass-bg: rgba(0, 255, 136, 0.05);
+    --glass-border: rgba(0, 255, 136, 0.2);
+    --glass-hover: rgba(0, 255, 136, 0.1);
+}
+
+/* ===============================
+   APPLY THEME VARIABLES
+   =============================== */
+
+/* Body Background */
+body {
+    background: var(--gradient-background);
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Glass Effects */
+.glass-effect {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-glass);
+}
+
+.glass-card:hover {
+    background: var(--glass-hover);
+    border-color: var(--glass-border);
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--gradient-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-secondary-dark) 100%);
+    box-shadow: 0 10px 20px rgba(var(--color-primary), 0.3);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--color-secondary-light);
+    border: 1px solid rgba(var(--color-secondary), 0.3);
+}
+
+/* Form Focus States */
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(var(--color-primary), 0.1);
+}
+
+/* Status Colors */
+.text-success { color: var(--color-success); }
+.text-warning { color: var(--color-warning); }
+.text-error { color: var(--color-error); }
+.text-info { color: var(--color-info); }
+
+.bg-success { background-color: var(--color-success); }
+.bg-warning { background-color: var(--color-warning); }
+.bg-error { background-color: var(--color-error); }
+.bg-info { background-color: var(--color-info); }
+
+/* ===============================
+   THEME UTILITIES
+   =============================== */
+
+/* Color Classes using Variables */
+.text-primary { color: var(--color-primary); }
+.text-secondary { color: var(--color-secondary); }
+.text-accent { color: var(--color-accent); }
+
+.bg-primary { background-color: var(--color-primary); }
+.bg-secondary { background-color: var(--color-secondary); }
+.bg-accent { background-color: var(--color-accent); }
+
+.border-primary { border-color: var(--color-primary); }
+.border-secondary { border-color: var(--color-secondary); }
+.border-accent { border-color: var(--color-accent); }
+
+/* Gradient Backgrounds */
+.bg-gradient-primary {
+    background: var(--gradient-primary);
+}
+
+.bg-gradient-secondary {
+    background: var(--gradient-secondary);
+}
+
+.bg-gradient-success {
+    background: var(--gradient-success);
+}
+
+/* Theme-aware Components */
+.trending-badge {
+    background: linear-gradient(135deg, var(--color-error), var(--color-error-dark));
+    color: var(--color-white);
+}
+
+.collaboration-type {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    color: var(--color-white);
+}
+
+.industry-tag {
+    background: var(--color-secondary);
+    color: var(--color-white);
+}
+
+/* ===============================
+   DYNAMIC THEME SWITCHING
+   =============================== */
+
+/* Theme transition animations */
+* {
+    transition: background-color 0.3s ease, 
+                color 0.3s ease, 
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Preserve specific animations */
+.animate-bounce,
+.animate-blob,
+.animate-pulse {
+    transition: none;
+}
+
+/* ===============================
+   RESPONSIVE THEME ADJUSTMENTS
+   =============================== */
+
+@media (max-width: 768px) {
+    :root {
+        --glass-bg: rgba(255, 255, 255, 0.08);
+        --glass-border: rgba(255, 255, 255, 0.15);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ===============================
+   HIGH CONTRAST MODE
+   =============================== */
+
+@media (prefers-contrast: high) {
+    :root {
+        --glass-bg: rgba(255, 255, 255, 0.15);
+        --glass-border: rgba(255, 255, 255, 0.4);
+        --color-primary: #4f9eff;
+        --color-secondary: #9f7fff;
+        --color-accent: #ff6bb3;
+    }
+}
