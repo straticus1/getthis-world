@@ -1,8 +1,8 @@
-# 🚀 Installation Guide - GetThis.World
+#  Installation Guide - GetThis.World
 
 This guide will walk you through setting up GetThis.World on your local machine or deploying it to production.
 
-## 📋 Prerequisites
+##  Prerequisites
 
 ### System Requirements
 - **PHP**: 8.0 or higher
@@ -34,7 +34,7 @@ Required extensions:
 - **Node.js**: For build tools (optional)
 - **AWS CLI**: For AWS deployment
 
-## 🛠️ Local Development Setup
+##  Local Development Setup
 
 ### Step 1: Clone the Repository
 
@@ -154,7 +154,7 @@ Add to `/etc/hosts`:
 3. Check that the database connection works by browsing ideas
 4. Verify no PHP errors appear in the browser or server logs
 
-## 🌐 Production Deployment
+##  Production Deployment
 
 ### Option 1: AWS Deployment (Automated)
 
@@ -268,7 +268,7 @@ sudo crontab -l | grep certbot
 2. Enable "Full (strict)" SSL mode
 3. Use Cloudflare's origin certificates
 
-## 🔧 Configuration
+##  Configuration
 
 ### Production Environment Variables
 
@@ -339,7 +339,7 @@ opcache.enable_cli=1
 </IfModule>
 ```
 
-## 🔍 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -400,7 +400,7 @@ ab -n 100 -c 10 http://your-domain.com/
 ab -n 50 -c 5 http://your-domain.com/?page=showcase
 ```
 
-## 🔄 Updates and Maintenance
+##  Updates and Maintenance
 
 ### Updating the Application
 
@@ -455,7 +455,7 @@ mysqladmin processlist
 sudo systemctl status apache2
 ```
 
-## 📞 Support
+##  Support
 
 If you encounter issues during installation:
 
@@ -465,7 +465,7 @@ If you encounter issues during installation:
 4. **Search documentation**: Check the main README.md for additional info
 5. **Contact support**: Email [hello@getthis.world](mailto:hello@getthis.world)
 
-## 🎉 Next Steps
+##  Next Steps
 
 After successful installation:
 
@@ -475,4 +475,4 @@ After successful installation:
 4. **Set up monitoring**: Implement error tracking and analytics
 5. **Scale as needed**: Add load balancers, CDNs, and caching layers
 
-Congratulations! Your GetThis.World installation should now be running successfully. 🌍✨
+Congratulations! Your GetThis.World installation should now be running successfully. 

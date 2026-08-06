@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# 🌍 GetThis.World Development Server
+#  GetThis.World Development Server
 # Author: Ryan Coleman <coleman.ryan@gmail.com>
 # 
 # Quick development server startup script
@@ -62,27 +62,27 @@ if lsof -Pi :$PORT -sTCP:LISTEN -t >/dev/null ; then
     fi
 fi
 
-echo "🌍 GetThis.World Development Server"
+echo " GetThis.World Development Server"
 echo "=================================="
 print_status "PHP Version: $PHP_VERSION"
 print_status "Starting server on port $PORT..."
 echo ""
 
-print_success "🚀 Server starting!"
+print_success " Server starting!"
 echo ""
-echo "📱 Access your application:"
-echo "  🏠 Main site:     http://localhost:$PORT"
-echo "  🎨 Theme demo:    http://localhost:$PORT/theme-demo.html"
-echo "  📊 Showcase:      http://localhost:$PORT?page=showcase"
-echo "  🤝 Collaborate:   http://localhost:$PORT?page=collaborate"
+echo " Access your application:"
+echo "   Main site:     http://localhost:$PORT"
+echo "   Theme demo:    http://localhost:$PORT/theme-demo.html"
+echo "   Showcase:      http://localhost:$PORT?page=showcase"
+echo "   Collaborate:   http://localhost:$PORT?page=collaborate"
 echo ""
-echo "🔧 Development tips:"
+echo " Development tips:"
 echo "  • Press Ctrl+C to stop the server"
 echo "  • Changes to PHP files will be reflected immediately"
 echo "  • CSS/JS changes may require a browser refresh (Ctrl+F5)"
 echo "  • Check browser console for JavaScript errors"
 echo ""
-echo "📋 Quick actions:"
+echo " Quick actions:"
 echo "  • Test theme switching with the floating button (bottom-right)"
 echo "  • Use browser dev tools to inspect responsive design"
 echo "  • Try different themes: setTheme('ocean'), setTheme('sunset'), etc."
@@ -91,8 +91,8 @@ echo ""
 # Function to handle cleanup on exit
 cleanup() {
     echo ""
-    print_status "🛑 Stopping development server..."
-    print_success "Server stopped. Thanks for developing GetThis.World! 🌍"
+    print_status " Stopping development server..."
+    print_success "Server stopped. Thanks for developing GetThis.World! "
 }
 
 # Set up trap for cleanup

@@ -40,27 +40,27 @@ $collaborationStats = $userManager->getCollaborationStats();
     <div class="container mx-auto px-4">
         <div class="text-center mb-12">
             <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
-                🌍 Global Idea <span class="gradient-text">Showcase</span>
+                Feasibility <span class="gradient-text">Showcase</span>
             </h1>
             <p class="text-xl text-gray-300 max-w-3xl mx-auto">
-                Discover trending business ideas from entrepreneurs around the world. 
-                Filter by country, industry, or search for specific concepts.
+                Browse practical business reports with early validation signals.
+                Filter by country, industry, or search for a specific buyer/problem.
             </p>
         </div>
 
         <!-- Search Bar -->
         <form class="search-container" data-search-form>
             <input type="search" name="search" class="search-input" 
-                   placeholder="Search business ideas..." 
+                   placeholder="Search reports, buyers, or problems..." 
                    value="<?php echo htmlspecialchars($searchQuery); ?>">
-            <div class="search-icon">🔍</div>
+            <div class="search-icon">Search</div>
         </form>
 
         <!-- Stats Bar -->
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
             <div class="glass-effect rounded-lg p-4 text-center">
                 <div class="text-2xl font-bold text-blue-400"><?php echo number_format($totalIdeas); ?></div>
-                <div class="text-gray-300 text-sm">Ideas Found</div>
+                <div class="text-gray-300 text-sm">Reports Found</div>
             </div>
             <div class="glass-effect rounded-lg p-4 text-center">
                 <div class="text-2xl font-bold text-green-400"><?php echo number_format(count($countries)); ?></div>
@@ -94,7 +94,7 @@ $collaborationStats = $userManager->getCollaborationStats();
                     <?php foreach ($countries as $country): ?>
                         <option value="<?php echo htmlspecialchars($country['code']); ?>" 
                                 <?php echo $selectedCountry === $country['code'] ? 'selected' : ''; ?>>
-                            <?php echo htmlspecialchars($country['flag_emoji'] . ' ' . $country['name']); ?>
+                            <?php echo htmlspecialchars($country['name']); ?>
                             (<?php echo $country['idea_count']; ?>)
                         </option>
                     <?php endforeach; ?>
@@ -118,8 +118,8 @@ $collaborationStats = $userManager->getCollaborationStats();
             <div class="filter-group">
                 <label class="filter-label">Type</label>
                 <select name="trending" class="filter-select">
-                    <option value="">All Ideas</option>
-                    <option value="1" <?php echo $showTrending ? 'selected' : ''; ?>>🔥 Trending Only</option>
+                    <option value="">All Reports</option>
+                    <option value="1" <?php echo $showTrending ? 'selected' : ''; ?>>Trending Only</option>
                 </select>
             </div>
 
@@ -146,7 +146,7 @@ $collaborationStats = $userManager->getCollaborationStats();
             <?php endif; ?>
             <?php if ($showTrending): ?>
                 <span class="bg-red-500/20 text-red-300 px-3 py-1 rounded-full text-xs">
-                    🔥 Trending
+                    Trending
                 </span>
             <?php endif; ?>
             <?php if ($searchQuery): ?>
@@ -167,18 +167,17 @@ $collaborationStats = $userManager->getCollaborationStats();
     <div class="container mx-auto px-4">
         <?php if (empty($ideas)): ?>
             <div class="text-center py-16">
-                <div class="text-6xl mb-4">🌍</div>
-                <h3 class="text-2xl font-bold text-white mb-4">No Ideas Found</h3>
+                <h3 class="text-2xl font-bold text-white mb-4">No Reports Found</h3>
                 <p class="text-gray-300 mb-8">
                     <?php if ($searchQuery): ?>
-                        No ideas match your search for "<?php echo htmlspecialchars($searchQuery); ?>". 
+                        No reports match your search for "<?php echo htmlspecialchars($searchQuery); ?>". 
                         Try adjusting your search terms.
                     <?php else: ?>
-                        No ideas match your current filters. Try adjusting your filters or browse all ideas.
+                        No reports match your current filters. Try adjusting your filters or browse all reports.
                     <?php endif; ?>
                 </p>
                 <a href="?page=showcase" class="btn btn-primary">
-                    Browse All Ideas
+                    Browse All Reports
                 </a>
             </div>
         <?php else: ?>
@@ -190,7 +189,6 @@ $collaborationStats = $userManager->getCollaborationStats();
                         <!-- Header with country and trending badge -->
                         <div class="flex items-center justify-between mb-4">
                             <div class="country-flag">
-                                <span class="flag"><?php echo htmlspecialchars($idea['flag_emoji']); ?></span>
                                 <div>
                                     <div class="text-sm font-medium text-white"><?php echo htmlspecialchars($idea['country_name']); ?></div>
                                     <div class="text-xs text-gray-400"><?php echo htmlspecialchars($idea['country_code']); ?></div>
@@ -221,7 +219,7 @@ $collaborationStats = $userManager->getCollaborationStats();
                         <?php if ($idea['revenue_yearly_formatted']): ?>
                             <div class="revenue-display mb-4">
                                 <div class="revenue-main"><?php echo $idea['revenue_yearly_formatted']; ?></div>
-                                <div class="revenue-period">Annual Revenue</div>
+                                <div class="revenue-period">Annual Revenue Range</div>
                             </div>
                         <?php endif; ?>
 
@@ -239,19 +237,19 @@ $collaborationStats = $userManager->getCollaborationStats();
                         <!-- Metrics Bar -->
                         <div class="metrics-bar mb-4">
                             <div class="metric-item">
-                                <span class="icon">👀</span>
+                                <span class="icon">Views</span>
                                 <span><?php echo number_format($idea['view_count']); ?></span>
                             </div>
                             <div class="metric-item">
-                                <span class="icon">❤️</span>
+                                <span class="icon">Interest</span>
                                 <span class="interest-count"><?php echo number_format($idea['interest_count']); ?></span>
                             </div>
                             <div class="metric-item">
-                                <span class="icon">🤝</span>
+                                <span class="icon">Collabs</span>
                                 <span><?php echo number_format($idea['collaboration_count']); ?></span>
                             </div>
                             <div class="metric-item">
-                                <span class="icon">📅</span>
+                                <span class="icon">Date</span>
                                 <span><?php echo date('M j', strtotime($idea['created_at'])); ?></span>
                             </div>
                         </div>
@@ -260,11 +258,11 @@ $collaborationStats = $userManager->getCollaborationStats();
                         <div class="flex gap-2">
                             <button class="btn btn-primary flex-1 text-sm" 
                                     data-interest-btn data-idea-id="<?php echo $idea['id']; ?>">
-                                ❤️ Interest
+                                Interest
                             </button>
                             <button class="btn btn-secondary flex-1 text-sm" 
                                     data-collaborate-btn data-idea-id="<?php echo $idea['id']; ?>">
-                                🤝 Collaborate
+                                Collaborate
                             </button>
                         </div>
                     </div>
@@ -287,17 +285,17 @@ $collaborationStats = $userManager->getCollaborationStats();
 <!-- Call to Action -->
 <section class="py-20 bg-gradient-to-r from-purple-600/20 to-blue-600/20">
     <div class="container mx-auto px-4 text-center">
-        <h2 class="text-3xl font-bold text-white mb-4">Don't See Your Perfect Idea?</h2>
+        <h2 class="text-3xl font-bold text-white mb-4">Need a report for your own constraints?</h2>
         <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">
-            Generate a custom business idea tailored to your preferences and location using our AI-powered idea generator.
+            Take the short GetThis.Money quiz to generate a feasibility report built around your location, budget, skills, and buyer.
         </p>
         
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="https://getthis.money" target="_blank" class="btn btn-primary">
-                🚀 Generate Custom Idea
+                Take the Quiz
             </a>
             <a href="?page=collaborate" class="btn btn-secondary">
-                🤝 Find Collaborators
+                Find Collaborators
             </a>
         </div>
     </div>

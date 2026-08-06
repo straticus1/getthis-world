@@ -13,7 +13,7 @@ class GetThisWorld {
     }
 
     init() {
-        console.log('🌍 GetThis.World initialized');
+        console.log(' GetThis.World initialized');
         
         // Initialize mobile menu
         this.initMobileMenu();
@@ -284,7 +284,7 @@ class GetThisWorld {
         .then(data => {
             if (data.success) {
                 button.classList.add('interested');
-                button.innerHTML = '❤️ Interested';
+                button.innerHTML = ' Interested';
                 
                 // Update counter if exists
                 const counter = button.closest('.idea-card').querySelector('.interest-count');

@@ -1,0 +1,60 @@
+{
+    "name": "getthis/world",
+    "description": "Global Business Ideas Platform - Showcase and Collaboration Hub",
+    "type": "project",
+    "keywords": ["business", "ideas", "collaboration", "entrepreneurship", "global"],
+    "homepage": "https://getthis.world",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ryan Coleman",
+            "email": "coleman.ryan@gmail.com",
+            "role": "Lead Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "firebase/jwt": "^6.0",
+        "stripe/stripe-php": "^13.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "squizlabs/php_codesniffer": "^3.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "GetThisWorld\\": "api/classes/"
+        },
+        "files": [
+            "api/config/config.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GetThisWorld\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "scripts": {
+        "test": "phpunit",
+        "test:coverage": "phpunit --coverage-html coverage",
+        "cs:check": "phpcs --standard=PSR12 api/",
+        "cs:fix": "phpcbf --standard=PSR12 api/",
+        "deploy:phase1": "./deploy-phase1.sh",
+        "serve": "php -S localhost:8000",
+        "db:setup": "mysql -u root -p < sql/create_database.sql",
+        "db:phase1": "mysql -u root -p getthis_world < sql/phase1_enhancements.sql"
+    },
+    "support": {
+        "email": "hello@getthis.world",
+        "issues": "https://github.com/your-username/getthis-world/issues",
+        "docs": "https://getthis.world/docs"
+    },
+    "version": "2.0.0"
+}

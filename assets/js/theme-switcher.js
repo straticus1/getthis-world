@@ -10,49 +10,49 @@ class ThemeSwitcher {
         this.themes = {
             'default': {
                 name: 'Default Blue',
-                icon: '🌍',
+                icon: 'DF',
                 primary: '#3b82f6',
                 secondary: '#8b5cf6',
                 accent: '#ec4899'
             },
             'ocean': {
                 name: 'Ocean Breeze',
-                icon: '🌊',
+                icon: 'OC',
                 primary: '#0ea5e9',
                 secondary: '#06b6d4',
                 accent: '#10b981'
             },
             'sunset': {
                 name: 'Sunset Glow',
-                icon: '🌅',
+                icon: 'SU',
                 primary: '#f59e0b',
                 secondary: '#ec4899',
                 accent: '#ef4444'
             },
             'forest': {
                 name: 'Forest Green',
-                icon: '🌲',
+                icon: 'FG',
                 primary: '#22c55e',
                 secondary: '#84cc16',
                 accent: '#eab308'
             },
             'purple-rain': {
                 name: 'Purple Rain',
-                icon: '🟣',
+                icon: 'PR',
                 primary: '#8b5cf6',
                 secondary: '#a855f7',
                 accent: '#ec4899'
             },
             'midnight': {
                 name: 'Midnight Sky',
-                icon: '🌙',
+                icon: 'MS',
                 primary: '#06b6d4',
                 secondary: '#6366f1',
                 accent: '#f472b6'
             },
             'neon': {
                 name: 'Neon Cyber',
-                icon: '⚡',
+                icon: 'NC',
                 primary: '#00ff88',
                 secondary: '#00ccff',
                 accent: '#ff0088'
@@ -67,7 +67,7 @@ class ThemeSwitcher {
         this.createThemeSwitcher();
         this.applyTheme(this.currentTheme);
         this.bindEvents();
-        console.log('🎨 Theme Switcher initialized');
+        console.log('Theme Switcher initialized');
     }
 
     getCurrentTheme() {
@@ -337,7 +337,7 @@ class ThemeSwitcher {
             detail: { theme: themeKey, colors: this.themes[themeKey] }
         }));
         
-        console.log(`🎨 Theme switched to: ${this.themes[themeKey].name}`);
+        console.log(`Theme switched to: ${this.themes[themeKey].name}`);
     }
 
     applyTheme(themeKey) {
@@ -396,7 +396,7 @@ class ThemeSwitcher {
         
         this.themes[key] = {
             name: themeConfig.name || key,
-            icon: themeConfig.icon || '🎨',
+            icon: themeConfig.icon || 'CT',
             primary: themeConfig.primary || '#3b82f6',
             secondary: themeConfig.secondary || '#8b5cf6',
             accent: themeConfig.accent || '#ec4899'
@@ -405,7 +405,7 @@ class ThemeSwitcher {
         // Refresh the theme switcher UI
         this.refreshThemeSwitcher();
         
-        console.log(`🎨 Custom theme "${key}" added`);
+        console.log(`Custom theme "${key}" added`);
     }
 
     refreshThemeSwitcher() {
@@ -424,7 +424,7 @@ class ThemeSwitcher {
             secondary: secondary,
             accent: accent,
             name: 'Custom Theme',
-            icon: '🎨'
+            icon: 'CT'
         };
     }
 

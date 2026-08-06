@@ -1,10 +1,10 @@
-# 🤝 Contributing to GetThis.World
+#  Contributing to GetThis.World
 
 Thank you for your interest in contributing to GetThis.World! This document provides guidelines and instructions for contributing to the project.
 
-## 🌟 How to Contribute
+##  How to Contribute
 
-### 🐛 Reporting Bugs
+###  Reporting Bugs
 
 Before submitting a bug report:
 - Check the [existing issues](https://github.com/your-username/getthis-world/issues) to see if it's already reported
@@ -24,7 +24,7 @@ When submitting a bug report, please include:
 - **Screenshots**: If applicable
 - **Error logs**: Relevant error messages
 
-### 💡 Suggesting Enhancements
+###  Suggesting Enhancements
 
 Enhancement suggestions are welcome! Please:
 - Check if the feature is already requested in [issues](https://github.com/your-username/getthis-world/issues)
@@ -32,7 +32,7 @@ Enhancement suggestions are welcome! Please:
 - Explain why this feature would be useful
 - Consider the scope and complexity
 
-### 🔧 Code Contributions
+###  Code Contributions
 
 #### Getting Started
 
@@ -151,7 +151,7 @@ async function submitCollaborationForm(form) {
 }
 ```
 
-### 🧪 Testing
+###  Testing
 
 Before submitting your changes:
 
@@ -175,7 +175,7 @@ Before submitting your changes:
    mysql -u root -p getthis_world < sql/create_database.sql
    ```
 
-### 📝 Documentation
+###  Documentation
 
 When contributing:
 - Update relevant documentation (README.md, INSTALL.md)
@@ -183,7 +183,7 @@ When contributing:
 - Update API documentation if applicable
 - Include examples in your documentation
 
-### 🎯 Pull Request Process
+###  Pull Request Process
 
 1. **Before submitting:**
    - Rebase your branch on the latest main branch
@@ -222,7 +222,7 @@ When contributing:
    - Make requested changes in the same branch
    - Keep the pull request updated
 
-### 🎨 Design Guidelines
+###  Design Guidelines
 
 **Visual Design:**
 - Follow the existing glassmorphism design system
@@ -242,7 +242,7 @@ When contributing:
 - Use efficient database queries
 - Consider caching strategies
 
-### 🌍 Internationalization
+###  Internationalization
 
 When adding new features:
 - Use language keys instead of hardcoded text
@@ -250,7 +250,7 @@ When adding new features:
 - Ensure date/time formatting is localizable
 - Test with different character sets
 
-### 🔒 Security Considerations
+###  Security Considerations
 
 **Always consider security:**
 - Validate all user input
@@ -266,7 +266,7 @@ When adding new features:
 - [ ] CSRF protection
 - [ ] Secure session handling
 
-### 📊 Performance Guidelines
+###  Performance Guidelines
 
 **Database:**
 - Use indexes appropriately
@@ -286,7 +286,7 @@ When adding new features:
 - Monitor memory usage
 - Profile critical code paths
 
-### 🚀 Release Process
+###  Release Process
 
 **For maintainers:**
 
@@ -304,21 +304,21 @@ When adding new features:
    - [ ] Performance impact assessed
    - [ ] Security review completed
 
-### 📞 Getting Help
+###  Getting Help
 
 **Need help with contribution?**
-- 📧 Email: [coleman.ryan@gmail.com](mailto:coleman.ryan@gmail.com)
-- 🐛 Issues: [GitHub Issues](https://github.com/your-username/getthis-world/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/your-username/getthis-world/discussions)
+-  Email: [coleman.ryan@gmail.com](mailto:coleman.ryan@gmail.com)
+-  Issues: [GitHub Issues](https://github.com/your-username/getthis-world/issues)
+-  Discussions: [GitHub Discussions](https://github.com/your-username/getthis-world/discussions)
 
-### 🎉 Recognition
+###  Recognition
 
 Contributors will be:
 - Added to the contributors list in README.md
 - Mentioned in release notes for significant contributions
 - Invited to become maintainers for consistent, high-quality contributions
 
-### 📋 Contributor License Agreement
+###  Contributor License Agreement
 
 By contributing to GetThis.World, you agree that:
 - Your contributions will be licensed under the same MIT license
@@ -327,8 +327,8 @@ By contributing to GetThis.World, you agree that:
 
 ---
 
-## 🙏 Thank You!
+##  Thank You!
 
 Every contribution, no matter how small, helps make GetThis.World better for entrepreneurs around the world. We appreciate your time and effort!
 
-**Happy coding! 🌍✨**
+**Happy coding! **

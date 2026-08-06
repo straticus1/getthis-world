@@ -1,28 +1,28 @@
-# 🌍 GetThis.World - Global Business Ideas Platform
+# GetThis.World - Business Feasibility Library
 
-A companion platform to GetThis.Money that showcases trending business ideas from around the world and facilitates global collaboration between entrepreneurs.
+A companion platform to GetThis.Money that publishes practical business feasibility reports, validation signals, and collaborator opportunities.
 
-## 🌟 Features
+##  Features
 
-### 🔍 Global Idea Showcase
-- **Public Gallery**: Browse business ideas from entrepreneurs worldwide
+###  Feasibility Showcase
+- **Public Gallery**: Browse business reports generated from real constraints
 - **Smart Filtering**: Filter by country, industry, trending status, and more
 - **Search Functionality**: Find specific ideas with full-text search
-- **Social Proof**: View trending scores, interest counts, and collaboration metrics
+- **Signal Tracking**: View interest, validation, and collaboration metrics
 
-### 🤝 Global Collaboration Platform
+###  Collaboration Signals
 - **Entrepreneur Profiles**: Connect with like-minded entrepreneurs globally
 - **Collaboration Requests**: Send and receive partnership requests
 - **Multiple Collaboration Types**: Co-founder, partner, investor, advisor, employee, freelancer
-- **Real-time Activity Feed**: See recent collaboration activity
+- **Activity Feed**: See recent collaboration interest
 
-### 📊 Advanced Features
-- **Trending Algorithm**: Smart scoring system based on views, interests, and collaborations
-- **Cross-border Insights**: See which ideas are trending in different countries
-- **Revenue Projections**: Display potential earnings for each business idea
+###  Planning Features
+- **Trending Algorithm**: Scoring based on views, interest, and collaboration requests
+- **Cross-border Insights**: See where similar reports are attracting attention
+- **Revenue Ranges**: Display testable assumptions instead of guaranteed projections
 - **Mobile-First Design**: Fully responsive across all devices
 
-### 🎨 Dynamic Theme System
+###  Dynamic Theme System
 - **7 Built-in Themes**: Multiple color schemes including Ocean, Sunset, Forest, Purple Rain, Midnight, and Neon
 - **Live Theme Switching**: Instant theme changes with smooth transitions
 - **Persistent Preferences**: Automatic theme preference saving in localStorage
@@ -30,7 +30,7 @@ A companion platform to GetThis.Money that showcases trending business ideas fro
 - **Developer API**: Programmatic theme switching and custom theme creation
 - **Mobile Optimized**: Touch-friendly theme switcher with responsive design
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Frontend
 - **HTML5/CSS3**: Modern semantic markup with CSS Grid and Flexbox
@@ -50,7 +50,7 @@ A companion platform to GetThis.Money that showcases trending business ideas fro
 - **AWS S3**: Static asset storage and backup
 - **AWS CloudFront**: Global CDN for fast content delivery
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - PHP 8.0+
@@ -128,7 +128,7 @@ FROM_EMAIL=hello@getthis.world
 GOOGLE_ANALYTICS_ID=
 ```
 
-## 🌐 AWS Deployment
+##  AWS Deployment
 
 Deploy to AWS using the included deployment script:
 
@@ -147,7 +147,7 @@ The deployment script will:
 - Configure CloudFront distribution
 - Set up security groups and networking
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 getthis.world/
@@ -180,7 +180,7 @@ getthis.world/
 └── deploy-aws.sh        # AWS deployment script
 ```
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 ### Ideas API
 - `GET /?ajax=get_ideas&country=&industry=&trending=&limit=12&offset=0`
@@ -209,7 +209,7 @@ const currentTheme = getCurrentTheme();
 // Add custom theme
 addCustomTheme('myBrand', {
     name: 'My Brand',
-    icon: '🚀',
+    icon: '',
     primary: '#ff0080',
     secondary: '#00ff80',
     accent: '#8000ff'
@@ -221,7 +221,7 @@ document.addEventListener('themeChanged', (e) => {
 });
 ```
 
-## 🎨 Design System
+##  Design System
 
 ### Dynamic Theme System
 The platform features a comprehensive theme system with 7 built-in themes:
@@ -232,12 +232,12 @@ The platform features a comprehensive theme system with 7 built-in themes:
 - **Accent Pink**: `#EC4899`
 
 #### Available Themes
-- **Ocean Breeze** 🌊: Blues and teals for a calm, professional look
-- **Sunset Glow** 🌅: Warm oranges and pinks for energy and creativity
-- **Forest Green** 🌲: Natural greens for eco-friendly and sustainable vibes
-- **Purple Rain** 🟣: Rich purples for luxury and sophistication
-- **Midnight Sky** 🌙: Dark blues for night mode and focus
-- **Neon Cyber** ⚡: Bright neon colors for tech and gaming aesthetics
+- **Ocean Breeze** : Blues and teals for a calm, professional look
+- **Sunset Glow** : Warm oranges and pinks for energy and creativity
+- **Forest Green** : Natural greens for eco-friendly and sustainable vibes
+- **Purple Rain** : Rich purples for luxury and sophistication
+- **Midnight Sky** : Dark blues for night mode and focus
+- **Neon Cyber** : Bright neon colors for tech and gaming aesthetics
 
 #### System Colors
 - **Success Green**: `#22C55E`
@@ -255,7 +255,7 @@ The platform features a comprehensive theme system with 7 built-in themes:
 - **Backdrop Filter**: `blur(20px)`
 - **Border**: `1px solid rgba(255, 255, 255, 0.1)`
 
-## 🔧 Configuration
+##  Configuration
 
 ### Database Schema
 The application uses a MySQL database with the following key tables:
@@ -277,7 +277,7 @@ The application uses a MySQL database with the following key tables:
 - **Debounced Search**: Prevents excessive API calls
 - **Minified Assets**: Compressed CSS and JavaScript
 
-## 🤝 Integration with GetThis.Money
+##  Integration with GetThis.Money
 
 The platform integrates with GetThis.Money through:
 
@@ -286,7 +286,7 @@ The platform integrates with GetThis.Money through:
 3. **Cross-platform Analytics**: Unified tracking across both sites
 4. **Shared User Experience**: Consistent branding and flows
 
-## 🔒 Security Features
+##  Security Features
 
 - **SQL Injection Protection**: Prepared statements throughout
 - **XSS Prevention**: Input sanitization and output encoding
@@ -295,14 +295,14 @@ The platform integrates with GetThis.Money through:
 - **Input Validation**: Server-side validation for all forms
 - **Secure Headers**: CSP, HSTS, and security headers
 
-## 📱 Mobile Experience
+##  Mobile Experience
 
 - **Responsive Design**: Optimized for all screen sizes
 - **Touch-Friendly**: Large tap targets and swipe gestures
 - **Fast Loading**: Optimized images and minimal JavaScript
 - **Offline Support**: Service worker for cached content
 
-## 🌍 Internationalization
+##  Internationalization
 
 Ready for global expansion with:
 - **Multi-language Support**: Template structure supports i18n
@@ -310,14 +310,14 @@ Ready for global expansion with:
 - **Date/Time Formatting**: Timezone-aware timestamps
 - **RTL Support**: CSS structure supports right-to-left languages
 
-## 📈 Analytics and Tracking
+##  Analytics and Tracking
 
 - **User Engagement**: Idea views, interests, and collaborations
 - **Geographic Insights**: Popular ideas by country/region
 - **Conversion Tracking**: From interest to collaboration
 - **Performance Monitoring**: Page load times and API response times
 
-## 🛠️ Development Tools
+##  Development Tools
 
 ### Available Scripts
 ```bash
@@ -340,7 +340,7 @@ php -f api/sync/manual-sync.php
 - **Prettier**: Code formatting
 - **EditorConfig**: Consistent editor settings
 
-## 🚀 Deployment
+##  Deployment
 
 ### Production Checklist
 - [ ] Environment variables configured
@@ -357,15 +357,15 @@ php -f api/sync/manual-sync.php
 - **Uptime**: Health check endpoints
 - **Usage Analytics**: User behavior tracking
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👨‍💻 Author
+##  Author
 
 **Ryan Coleman** - [coleman.ryan@gmail.com](mailto:coleman.ryan@gmail.com)
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -373,7 +373,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📞 Support
+##  Support
 
 For support and questions:
 - Email: [hello@getthis.world](mailto:hello@getthis.world)
@@ -382,4 +382,4 @@ For support and questions:
 
 ---
 
-**🌍 Connecting entrepreneurs globally, one idea at a time.**
+** Connecting entrepreneurs globally, one idea at a time.**

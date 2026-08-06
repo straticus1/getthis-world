@@ -1,13 +1,13 @@
 #!/bin/bash
 
-# 🌍 GetThis.World Development Setup Script
+#  GetThis.World Development Setup Script
 # Author: Ryan Coleman <coleman.ryan@gmail.com>
 # 
 # Quick setup script for local development environment
 
 set -e
 
-echo "🌍 Setting up GetThis.World development environment..."
+echo " Setting up GetThis.World development environment..."
 echo ""
 
 # Color codes for output
@@ -46,7 +46,7 @@ print_status "Checking prerequisites..."
 if command -v php >/dev/null 2>&1; then
     PHP_VERSION=$(php -v | head -n1 | cut -d' ' -f2 | cut -d'.' -f1-2)
     if [[ $(echo "$PHP_VERSION >= 8.0" | bc -l) -eq 1 ]]; then
-        print_success "PHP $PHP_VERSION found ✓"
+        print_success "PHP $PHP_VERSION found "
     else
         print_warning "PHP version $PHP_VERSION found, but 8.0+ is recommended"
     fi
@@ -57,7 +57,7 @@ fi
 
 # Check MySQL/MariaDB
 if command -v mysql >/dev/null 2>&1; then
-    print_success "MySQL/MariaDB found ✓"
+    print_success "MySQL/MariaDB found "
 else
     print_warning "MySQL/MariaDB not found. You'll need it for database operations"
 fi
@@ -97,7 +97,7 @@ EOF
     print_success ".env file created"
     print_warning "Please edit .env with your actual database credentials"
 else
-    print_success ".env file already exists ✓"
+    print_success ".env file already exists "
 fi
 
 # Create logs directory if it doesn't exist
@@ -134,24 +134,24 @@ fi
 if lsof -Pi :8000 -sTCP:LISTEN -t >/dev/null ; then
     print_warning "Port 8000 is already in use. The dev server may not start properly"
 else
-    print_success "Port 8000 is available ✓"
+    print_success "Port 8000 is available "
 fi
 
 echo ""
-print_success "🎉 Setup complete!"
+print_success " Setup complete!"
 echo ""
-echo "📋 Next steps:"
+echo " Next steps:"
 echo "  1. Edit .env file with your database credentials"
 echo "  2. Start the development server: ./start-dev.sh"
 echo "  3. Open http://localhost:8000 in your browser"
 echo "  4. Try the theme switcher demo: http://localhost:8000/theme-demo.html"
 echo ""
-echo "🔧 Available commands:"
+echo " Available commands:"
 echo "  ./start-dev.sh      - Start development server"
 echo "  ./deploy-aws.sh     - Deploy to AWS"
 echo ""
-echo "📚 Documentation:"
+echo " Documentation:"
 echo "  README.md           - Complete project documentation"
 echo "  CHANGELOG.md        - Release history and features"
 echo ""
-print_status "Happy coding! 🚀"
+print_status "Happy coding! "

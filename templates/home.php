@@ -8,23 +8,18 @@ $recentActivity = $userManager->getRecentActivity(5);
 
 <!-- Hero Section -->
 <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
-    <!-- Animated Background -->
-    <div class="absolute inset-0 opacity-20">
-        <div class="absolute top-20 left-10 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
-        <div class="absolute top-40 right-10 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
-        <div class="absolute -bottom-8 left-20 w-72 h-72 bg-pink-500 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
-    </div>
-
     <div class="relative z-10 text-center px-4 max-w-6xl mx-auto">
         <div class="mb-8">
+            <div class="inline-flex items-center px-4 py-2 rounded-lg border border-white/10 bg-white/5 text-blue-200 text-sm font-semibold mb-6">
+                Companion library for GetThis.Money
+            </div>
             <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
-                Discover Ideas<br>
-                <span class="gradient-text">From Around the</span><br>
-                <span class="text-6xl md:text-8xl">🌍</span>
+                Browse business<br>
+                <span class="gradient-text">reports worth testing</span>
             </h1>
             <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-8">
-                Explore trending business ideas from global entrepreneurs. 
-                Connect with co-founders worldwide and build the future together.
+                GetThis.World is the public layer: feasibility reports, validation signals,
+                and collaborator interest from ideas created on GetThis.Money.
             </p>
         </div>
 
@@ -32,7 +27,7 @@ $recentActivity = $userManager->getRecentActivity(5);
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
             <div class="glass-effect rounded-lg p-6 text-center">
                 <div class="text-3xl font-bold text-blue-400 mb-2"><?php echo number_format($stats['total_ideas']); ?></div>
-                <div class="text-gray-300 text-sm">Global Ideas</div>
+                <div class="text-gray-300 text-sm">Reports</div>
             </div>
             <div class="glass-effect rounded-lg p-6 text-center">
                 <div class="text-3xl font-bold text-green-400 mb-2"><?php echo number_format($stats['total_countries']); ?></div>
@@ -40,7 +35,7 @@ $recentActivity = $userManager->getRecentActivity(5);
             </div>
             <div class="glass-effect rounded-lg p-6 text-center">
                 <div class="text-3xl font-bold text-purple-400 mb-2"><?php echo number_format($stats['total_interests']); ?></div>
-                <div class="text-gray-300 text-sm">Interests</div>
+                <div class="text-gray-300 text-sm">Signals</div>
             </div>
             <div class="glass-effect rounded-lg p-6 text-center">
                 <div class="text-3xl font-bold text-pink-400 mb-2"><?php echo number_format($stats['trending_count']); ?></div>
@@ -51,13 +46,13 @@ $recentActivity = $userManager->getRecentActivity(5);
         <!-- CTA Buttons -->
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="?page=showcase" class="bg-gradient-to-r from-blue-500 to-purple-600 text-white py-4 px-8 rounded-lg font-semibold hover:from-blue-600 hover:to-purple-700 transition-all duration-200 transform hover:scale-105">
-                Explore Ideas
+                Browse Reports
             </a>
             <a href="?page=collaborate" class="bg-gradient-to-r from-green-500 to-blue-500 text-white py-4 px-8 rounded-lg font-semibold hover:from-green-600 hover:to-blue-600 transition-all duration-200 transform hover:scale-105">
-                Find Co-founders
+                Find Collaborators
             </a>
             <a href="https://getthis.money" target="_blank" class="border border-white/20 text-white py-4 px-8 rounded-lg font-semibold hover:bg-white/10 transition-all duration-200 transform hover:scale-105">
-                Generate New Ideas
+                Take the Quiz
             </a>
         </div>
     </div>
@@ -75,9 +70,9 @@ $recentActivity = $userManager->getRecentActivity(5);
 <section class="py-20 bg-black/20">
     <div class="container mx-auto px-4">
         <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-white mb-4">🌟 Featured Global Ideas</h2>
+            <h2 class="text-4xl font-bold text-white mb-4">Featured Feasibility Reports</h2>
             <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                Hand-picked business opportunities from around the world that are making waves
+                Practical opportunities with buyer, budget, and validation context attached
             </p>
         </div>
 
@@ -86,14 +81,13 @@ $recentActivity = $userManager->getRecentActivity(5);
             <div class="glass-effect rounded-xl p-6 hover:bg-white/10 transition-all duration-300 transform hover:scale-105">
                 <div class="flex items-center justify-between mb-4">
                     <div class="flex items-center space-x-3">
-                        <span class="text-2xl"><?php echo htmlspecialchars($idea['flag_emoji']); ?></span>
                         <div>
                             <div class="text-sm text-gray-300"><?php echo htmlspecialchars($idea['country_name']); ?></div>
                             <div class="text-xs text-gray-400"><?php echo htmlspecialchars($idea['industry_name']); ?></div>
                         </div>
                     </div>
                     <div class="text-right">
-                        <div class="text-sm font-semibold text-green-400"><?php echo $idea['revenue_yearly_formatted']; ?>/year</div>
+                        <div class="text-sm font-semibold text-green-400"><?php echo $idea['revenue_yearly_formatted']; ?>/yr range</div>
                         <div class="text-xs text-gray-400"><?php echo $idea['trending_score']; ?> trending</div>
                     </div>
                 </div>
@@ -103,9 +97,9 @@ $recentActivity = $userManager->getRecentActivity(5);
 
                 <div class="flex items-center justify-between text-sm text-gray-400">
                     <div class="flex items-center space-x-4">
-                        <span>👀 <?php echo number_format($idea['view_count']); ?></span>
-                        <span>❤️ <?php echo number_format($idea['interest_count']); ?></span>
-                        <span>🤝 <?php echo number_format($idea['collaboration_count']); ?></span>
+                        <span>Views <?php echo number_format($idea['view_count']); ?></span>
+                        <span>Interest <?php echo number_format($idea['interest_count']); ?></span>
+                        <span>Collabs <?php echo number_format($idea['collaboration_count']); ?></span>
                     </div>
                     <a href="?page=showcase&id=<?php echo $idea['id']; ?>" class="text-blue-400 hover:text-blue-300 font-medium">
                         Learn More →
@@ -117,7 +111,7 @@ $recentActivity = $userManager->getRecentActivity(5);
 
         <div class="text-center mt-12">
             <a href="?page=showcase" class="bg-gradient-to-r from-purple-500 to-pink-600 text-white py-3 px-8 rounded-lg font-semibold hover:from-purple-600 hover:to-pink-700 transition-all duration-200 transform hover:scale-105">
-                View All Ideas
+                View All Reports
             </a>
         </div>
     </div>
@@ -129,9 +123,9 @@ $recentActivity = $userManager->getRecentActivity(5);
 <section class="py-20">
     <div class="container mx-auto px-4">
         <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-white mb-4">🔥 Trending Worldwide</h2>
+            <h2 class="text-4xl font-bold text-white mb-4">Trending Signals</h2>
             <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                Ideas that are capturing global attention and attracting collaborators
+                Reports attracting views, interest, and collaboration requests
             </p>
         </div>
 
@@ -139,9 +133,8 @@ $recentActivity = $userManager->getRecentActivity(5);
             <?php foreach ($trendingIdeas as $idea): ?>
             <div class="glass-effect rounded-lg p-6 hover:bg-white/10 transition-all duration-300">
                 <div class="flex items-center justify-between mb-3">
-                    <span class="text-lg"><?php echo htmlspecialchars($idea['flag_emoji']); ?></span>
                     <div class="bg-red-500/20 text-red-300 px-2 py-1 rounded text-xs font-semibold">
-                        🔥 <?php echo $idea['trending_score']; ?>
+                        Signal <?php echo $idea['trending_score']; ?>
                     </div>
                 </div>
 
@@ -155,8 +148,8 @@ $recentActivity = $userManager->getRecentActivity(5);
 
                 <div class="mt-3 pt-3 border-t border-white/10 flex items-center justify-between text-xs text-gray-400">
                     <div class="flex space-x-2">
-                        <span>👀 <?php echo number_format($idea['view_count']); ?></span>
-                        <span>❤️ <?php echo number_format($idea['interest_count']); ?></span>
+                        <span>Views <?php echo number_format($idea['view_count']); ?></span>
+                        <span>Interest <?php echo number_format($idea['interest_count']); ?></span>
                     </div>
                     <a href="?page=showcase&id=<?php echo $idea['id']; ?>" class="text-blue-400 hover:text-blue-300">
                         View →
@@ -174,9 +167,9 @@ $recentActivity = $userManager->getRecentActivity(5);
 <section class="py-20 bg-black/20">
     <div class="container mx-auto px-4">
         <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-white mb-4">🤝 Global Collaboration</h2>
+            <h2 class="text-4xl font-bold text-white mb-4">Collaboration Activity</h2>
             <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                Recent collaboration requests from entrepreneurs around the world
+                Recent requests around reports people want to validate or build
             </p>
         </div>
 
@@ -195,7 +188,6 @@ $recentActivity = $userManager->getRecentActivity(5);
                 <div class="flex-grow">
                     <div class="flex items-center space-x-2 mb-1">
                         <span class="font-semibold text-white"><?php echo htmlspecialchars($activity['requester_name']); ?></span>
-                        <span class="text-gray-300"><?php echo htmlspecialchars($activity['flag_emoji']); ?></span>
                         <span class="text-gray-400 text-sm">looking for</span>
                         <span class="bg-blue-500/20 text-blue-300 px-2 py-1 rounded text-xs font-semibold">
                             <?php echo ucfirst($activity['collaboration_type']); ?>
@@ -214,7 +206,7 @@ $recentActivity = $userManager->getRecentActivity(5);
 
         <div class="text-center mt-12">
             <a href="?page=collaborate" class="bg-gradient-to-r from-green-500 to-blue-500 text-white py-3 px-8 rounded-lg font-semibold hover:from-green-600 hover:to-blue-600 transition-all duration-200 transform hover:scale-105">
-                Start Collaborating
+                View Collaboration Requests
             </a>
         </div>
     </div>
@@ -227,38 +219,38 @@ $recentActivity = $userManager->getRecentActivity(5);
         <div class="text-center mb-16">
             <h2 class="text-4xl font-bold text-white mb-4">How It Works</h2>
             <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                Connecting global entrepreneurs in three simple steps
+                From quiz result to public signal in three steps
             </p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <div class="text-center">
-                <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center text-3xl">
-                    🔍
+                <div class="w-20 h-20 mx-auto mb-6 border border-blue-400/40 bg-blue-400/10 flex items-center justify-center text-xl font-bold text-blue-200">
+                    1
                 </div>
-                <h3 class="text-xl font-semibold text-white mb-4">1. Discover Ideas</h3>
+                <h3 class="text-xl font-semibold text-white mb-4">1. Browse Reports</h3>
                 <p class="text-gray-300">
-                    Browse trending business ideas from entrepreneurs worldwide. Filter by country, industry, or trending status.
+                    Review feasibility reports by country, industry, buyer type, and validation activity.
                 </p>
             </div>
 
             <div class="text-center">
-                <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-green-500 to-blue-500 rounded-full flex items-center justify-center text-3xl">
-                    🤝
+                <div class="w-20 h-20 mx-auto mb-6 border border-green-400/40 bg-green-400/10 flex items-center justify-center text-xl font-bold text-green-200">
+                    2
                 </div>
-                <h3 class="text-xl font-semibold text-white mb-4">2. Connect Globally</h3>
+                <h3 class="text-xl font-semibold text-white mb-4">2. Compare Signals</h3>
                 <p class="text-gray-300">
-                    Find potential co-founders, partners, or collaborators from around the world who share your vision.
+                    Look at views, interest, collaboration requests, and the assumptions each report still needs to prove.
                 </p>
             </div>
 
             <div class="text-center">
-                <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center text-3xl">
-                    🚀
+                <div class="w-20 h-20 mx-auto mb-6 border border-purple-400/40 bg-purple-400/10 flex items-center justify-center text-xl font-bold text-purple-200">
+                    3
                 </div>
-                <h3 class="text-xl font-semibold text-white mb-4">3. Build Together</h3>
+                <h3 class="text-xl font-semibold text-white mb-4">3. Validate Together</h3>
                 <p class="text-gray-300">
-                    Collaborate across borders to turn great ideas into successful businesses with global reach.
+                    Contact operators, advisors, or collaborators when a report has a concrete next test.
                 </p>
             </div>
         </div>
@@ -268,17 +260,17 @@ $recentActivity = $userManager->getRecentActivity(5);
 <!-- CTA Section -->
 <section class="py-20 bg-gradient-to-r from-blue-600/20 to-purple-600/20">
     <div class="container mx-auto px-4 text-center">
-        <h2 class="text-4xl font-bold text-white mb-4">Ready to Go Global?</h2>
+        <h2 class="text-4xl font-bold text-white mb-4">Need a report of your own?</h2>
         <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">
-            Join thousands of entrepreneurs building the future together. Your next co-founder might be on the other side of the world.
+            Take the short quiz on GetThis.Money, then use GetThis.World to compare signals and find collaborators.
         </p>
         
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="https://getthis.money" target="_blank" class="bg-gradient-to-r from-blue-500 to-purple-600 text-white py-4 px-8 rounded-lg font-semibold hover:from-blue-600 hover:to-purple-700 transition-all duration-200 transform hover:scale-105">
-                Generate Your Idea
+                Take the Quiz
             </a>
             <a href="?page=showcase" class="border border-white/20 text-white py-4 px-8 rounded-lg font-semibold hover:bg-white/10 transition-all duration-200 transform hover:scale-105">
-                Browse Ideas
+                Browse Reports
             </a>
         </div>
     </div>

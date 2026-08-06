@@ -1,6 +1,6 @@
 <?php
 /**
- * GetThis.World - Global Idea Showcase & Collaboration Platform
+ * GetThis.World - Business Feasibility Reports & Collaboration
  * Author: Ryan Coleman <coleman.ryan@gmail.com>
  * License: MIT
  * 
@@ -70,10 +70,10 @@ if (isset($_GET['ajax'])) {
 }
 
 // Set page title based on current page
-$pageTitle = 'GetThis.World - Global Business Ideas & Collaboration';
+$pageTitle = 'GetThis.World - Business Feasibility Reports & Collaboration';
 switch ($page) {
     case 'showcase':
-        $pageTitle = 'Global Idea Showcase - GetThis.World';
+        $pageTitle = 'Feasibility Showcase - GetThis.World';
         break;
     case 'collaborate':
         $pageTitle = 'Global Collaboration - GetThis.World';
@@ -91,13 +91,13 @@ switch ($page) {
     <title><?php echo htmlspecialchars($pageTitle); ?></title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Discover trending business ideas from around the world and connect with global entrepreneurs for collaboration opportunities.">
-    <meta name="keywords" content="global business ideas, international collaboration, trending startups, worldwide entrepreneurs, cross-border business">
+    <meta name="description" content="Browse practical business feasibility reports, validation signals, and collaboration opportunities from GetThis.Money.">
+    <meta name="keywords" content="business feasibility, validation reports, startup ideas, entrepreneur collaboration, business planning">
     <meta name="author" content="Ryan Coleman">
     
     <!-- Open Graph Tags -->
     <meta property="og:title" content="<?php echo htmlspecialchars($pageTitle); ?>">
-    <meta property="og:description" content="Discover trending business ideas from around the world and connect with global entrepreneurs.">
+    <meta property="og:description" content="Browse practical business feasibility reports and connect around ideas with real validation signals.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://getthis.world<?php echo $_SERVER['REQUEST_URI']; ?>">
     <meta property="og:image" content="https://getthis.world/assets/images/og-image.jpg">
@@ -105,7 +105,7 @@ switch ($page) {
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo htmlspecialchars($pageTitle); ?>">
-    <meta name="twitter:description" content="Discover trending business ideas from around the world and connect with global entrepreneurs.">
+    <meta name="twitter:description" content="Browse practical business feasibility reports and collaboration opportunities.">
     <meta name="twitter:image" content="https://getthis.world/assets/images/twitter-image.jpg">
     
     <!-- Stylesheets -->
@@ -127,7 +127,7 @@ switch ($page) {
         "@type": "WebSite",
         "name": "GetThis.World",
         "url": "https://getthis.world",
-        "description": "Global platform for discovering trending business ideas and connecting entrepreneurs worldwide",
+        "description": "Platform for browsing business feasibility reports and collaboration signals",
         "publisher": {
             "@type": "Organization",
             "name": "GetThis.World"
@@ -142,7 +142,7 @@ switch ($page) {
             <div class="flex items-center justify-between h-16">
                 <div class="flex items-center space-x-4">
                     <a href="/" class="text-2xl font-bold text-white">
-                        🌍 GetThis.<span class="text-blue-400">World</span>
+                        GetThis.<span class="text-blue-400">World</span>
                     </a>
                 </div>
                 
@@ -150,7 +150,7 @@ switch ($page) {
                     <a href="/" class="text-gray-300 hover:text-white transition-colors">Home</a>
                     <a href="?page=showcase" class="text-gray-300 hover:text-white transition-colors">Showcase</a>
                     <a href="?page=collaborate" class="text-gray-300 hover:text-white transition-colors">Collaborate</a>
-                    <a href="https://getthis.money" target="_blank" class="text-gray-300 hover:text-blue-400 transition-colors">Generate Ideas</a>
+                    <a href="https://getthis.money" target="_blank" class="text-gray-300 hover:text-blue-400 transition-colors">Take Quiz</a>
                 </div>
                 
                 <div class="md:hidden">
@@ -169,7 +169,7 @@ switch ($page) {
                 <a href="/" class="block text-gray-300 hover:text-white py-2">Home</a>
                 <a href="?page=showcase" class="block text-gray-300 hover:text-white py-2">Showcase</a>
                 <a href="?page=collaborate" class="block text-gray-300 hover:text-white py-2">Collaborate</a>
-                <a href="https://getthis.money" target="_blank" class="block text-gray-300 hover:text-blue-400 py-2">Generate Ideas</a>
+                <a href="https://getthis.money" target="_blank" class="block text-gray-300 hover:text-blue-400 py-2">Take Quiz</a>
             </div>
         </div>
     </nav>
@@ -200,14 +200,14 @@ switch ($page) {
         <div class="container mx-auto px-4 py-12">
             <div class="grid md:grid-cols-4 gap-8">
                 <div class="col-span-2">
-                    <h3 class="text-2xl font-bold text-white mb-4">🌍 GetThis.<span class="text-blue-400">World</span></h3>
+                    <h3 class="text-2xl font-bold text-white mb-4">GetThis.<span class="text-blue-400">World</span></h3>
                     <p class="text-gray-300 mb-4">
-                        Connecting global entrepreneurs with trending business ideas from around the world. 
-                        Collaborate, innovate, and build the future together.
+                        A companion library for practical business feasibility reports, validation signals,
+                        and collaboration opportunities.
                     </p>
                     <div class="flex space-x-4">
                         <a href="https://getthis.money" target="_blank" class="text-blue-400 hover:text-blue-300 transition-colors">
-                            Generate Ideas →
+                            Take the Quiz →
                         </a>
                     </div>
                 </div>
@@ -216,7 +216,7 @@ switch ($page) {
                     <h4 class="font-semibold text-white mb-4">Platform</h4>
                     <ul class="space-y-2 text-gray-300">
                         <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
-                        <li><a href="?page=showcase" class="hover:text-white transition-colors">Global Showcase</a></li>
+                        <li><a href="?page=showcase" class="hover:text-white transition-colors">Feasibility Showcase</a></li>
                         <li><a href="?page=collaborate" class="hover:text-white transition-colors">Collaboration</a></li>
                         <li><a href="?page=about" class="hover:text-white transition-colors">About</a></li>
                     </ul>
@@ -233,8 +233,7 @@ switch ($page) {
             
             <div class="border-t border-white/10 mt-8 pt-8 text-center">
                 <p class="text-gray-400 text-sm">
-                    © <?php echo date('Y'); ?> GetThis.World - Global Business Ideas Platform. 
-                    Built with ❤️ for global entrepreneurs.
+                    © <?php echo date('Y'); ?> GetThis.World - Business feasibility reports and collaboration signals.
                 </p>
             </div>
         </div>

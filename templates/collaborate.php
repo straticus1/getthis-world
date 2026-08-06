@@ -11,11 +11,11 @@ $countries = $ideaManager->getCountries();
     <div class="container mx-auto px-4">
         <div class="text-center mb-16">
             <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
-                🤝 Global <span class="gradient-text">Collaboration</span>
+                Collaboration <span class="gradient-text">Signals</span>
             </h1>
             <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto">
-                Connect with entrepreneurs worldwide. Find co-founders, partners, investors, 
-                and advisors to bring your business ideas to life.
+                Find operators, advisors, and collaborators around feasibility reports that have a concrete buyer,
+                validation plan, and next test.
             </p>
         </div>
 
@@ -45,9 +45,9 @@ $countries = $ideaManager->getCountries();
 <section class="py-16 bg-black/20">
     <div class="container mx-auto px-4">
         <div class="text-center mb-12">
-            <h2 class="text-3xl font-bold text-white mb-4">Meet Global Entrepreneurs</h2>
+            <h2 class="text-3xl font-bold text-white mb-4">Meet Potential Collaborators</h2>
             <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                Connect with talented entrepreneurs from around the world who are ready to collaborate
+                Review people by skill, location, and collaboration history before starting a conversation.
             </p>
         </div>
 
@@ -75,9 +75,6 @@ $countries = $ideaManager->getCountries();
                         <?php endif; ?>
 
                         <div class="flex items-center justify-center mb-3">
-                            <?php if ($entrepreneur['flag_emoji']): ?>
-                                <span class="text-lg mr-2"><?php echo $entrepreneur['flag_emoji']; ?></span>
-                            <?php endif; ?>
                             <span class="text-gray-300 text-sm">
                                 <?php echo htmlspecialchars($entrepreneur['country_name'] ?? 'Global'); ?>
                             </span>
@@ -117,10 +114,9 @@ $countries = $ideaManager->getCountries();
             </div>
         <?php else: ?>
             <div class="text-center py-16">
-                <div class="text-6xl mb-4">🌍</div>
-                <h3 class="text-2xl font-bold text-white mb-4">Be the First!</h3>
+                <h3 class="text-2xl font-bold text-white mb-4">Be the first collaborator</h3>
                 <p class="text-gray-300 mb-8">
-                    No entrepreneurs have joined yet. Be the first to create a profile and start connecting globally.
+                    No collaborators have joined yet. Create a profile and attach yourself to a report worth validating.
                 </p>
                 <button class="btn btn-primary">
                     Create Your Profile
@@ -135,9 +131,9 @@ $countries = $ideaManager->getCountries();
 <section class="py-16">
     <div class="container mx-auto px-4">
         <div class="text-center mb-12">
-            <h2 class="text-3xl font-bold text-white mb-4">🌐 Recent Global Activity</h2>
+            <h2 class="text-3xl font-bold text-white mb-4">Recent Collaboration Activity</h2>
             <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                See what's happening in the global entrepreneurship community
+                See which reports are attracting requests and what kind of help people are seeking.
             </p>
         </div>
 
@@ -158,7 +154,6 @@ $countries = $ideaManager->getCountries();
                             <span class="font-semibold text-white">
                                 <?php echo htmlspecialchars($activity['requester_name']); ?>
                             </span>
-                            <span class="text-lg"><?php echo htmlspecialchars($activity['flag_emoji']); ?></span>
                             <span class="text-gray-400 text-sm">is looking for a</span>
                             <span class="collaboration-type">
                                 <?php echo ucfirst($activity['collaboration_type']); ?>
@@ -166,7 +161,7 @@ $countries = $ideaManager->getCountries();
                         </div>
                         
                         <div class="text-gray-300 text-sm">
-                            for the idea: "<a href="?page=showcase&id=<?php echo $activity['idea_id']; ?>" 
+                            for the report: "<a href="?page=showcase&id=<?php echo $activity['idea_id']; ?>" 
                                             class="text-blue-400 hover:text-blue-300">
                                 <?php echo htmlspecialchars($activity['idea_title']); ?>
                             </a>"
@@ -193,40 +188,40 @@ $countries = $ideaManager->getCountries();
 <section class="py-20 bg-black/20">
     <div class="container mx-auto px-4">
         <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-white mb-4">How Global Collaboration Works</h2>
+            <h2 class="text-4xl font-bold text-white mb-4">How Collaboration Works</h2>
             <p class="text-xl text-gray-300 max-w-2xl mx-auto">
-                Connect with entrepreneurs in three simple steps
+                Connect around a report only after the next test is clear.
             </p>
         </div>
 
         <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <div class="text-center">
-                <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center text-3xl">
-                    👤
+                <div class="w-20 h-20 mx-auto mb-6 border border-blue-400/40 bg-blue-400/10 flex items-center justify-center text-xl font-bold text-blue-200">
+                    1
                 </div>
                 <h3 class="text-xl font-semibold text-white mb-4">1. Create Your Profile</h3>
                 <p class="text-gray-300">
-                    Showcase your skills, experience, and interests. Let other entrepreneurs know what you bring to the table.
+                    Show your skills, experience, and the kind of validation work you can actually help with.
                 </p>
             </div>
 
             <div class="text-center">
-                <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-green-500 to-blue-500 rounded-full flex items-center justify-center text-3xl">
-                    🔍
+                <div class="w-20 h-20 mx-auto mb-6 border border-green-400/40 bg-green-400/10 flex items-center justify-center text-xl font-bold text-green-200">
+                    2
                 </div>
                 <h3 class="text-xl font-semibold text-white mb-4">2. Find Your Match</h3>
                 <p class="text-gray-300">
-                    Browse business ideas and entrepreneur profiles. Send collaboration requests for projects that excite you.
+                    Browse reports and collaborator profiles. Send requests when the buyer, offer, and first test make sense.
                 </p>
             </div>
 
             <div class="text-center">
-                <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center text-3xl">
-                    🚀
+                <div class="w-20 h-20 mx-auto mb-6 border border-purple-400/40 bg-purple-400/10 flex items-center justify-center text-xl font-bold text-purple-200">
+                    3
                 </div>
-                <h3 class="text-xl font-semibold text-white mb-4">3. Build Together</h3>
+                <h3 class="text-xl font-semibold text-white mb-4">3. Validate Together</h3>
                 <p class="text-gray-300">
-                    Connect directly with matched entrepreneurs and start building your business idea together, across borders.
+                    Coordinate outreach, customer discovery, pilots, and compliance checks before spending real money.
                 </p>
             </div>
         </div>
@@ -245,7 +240,6 @@ $countries = $ideaManager->getCountries();
 
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             <div class="glass-effect rounded-lg p-6 text-center">
-                <div class="text-3xl mb-4">👑</div>
                 <h3 class="text-lg font-semibold text-white mb-3">Co-founder</h3>
                 <p class="text-gray-300 text-sm">
                     Partner with equal ownership and shared responsibility for building the business from the ground up.
@@ -253,7 +247,6 @@ $countries = $ideaManager->getCountries();
             </div>
 
             <div class="glass-effect rounded-lg p-6 text-center">
-                <div class="text-3xl mb-4">🤝</div>
                 <h3 class="text-lg font-semibold text-white mb-3">Business Partner</h3>
                 <p class="text-gray-300 text-sm">
                     Collaborate as strategic partners with complementary skills or resources.
@@ -261,7 +254,7 @@ $countries = $ideaManager->getCountries();
             </div>
 
             <div class="glass-effect rounded-lg p-6 text-center">
-                <div class="text-3xl mb-4">💰</div>
+                <div class="text-3xl mb-4"></div>
                 <h3 class="text-lg font-semibold text-white mb-3">Investor</h3>
                 <p class="text-gray-300 text-sm">
                     Provide funding and expertise to help promising ideas reach their potential.
@@ -269,7 +262,6 @@ $countries = $ideaManager->getCountries();
             </div>
 
             <div class="glass-effect rounded-lg p-6 text-center">
-                <div class="text-3xl mb-4">🧠</div>
                 <h3 class="text-lg font-semibold text-white mb-3">Advisor</h3>
                 <p class="text-gray-300 text-sm">
                     Share your expertise and guide entrepreneurs with industry knowledge and connections.
@@ -277,7 +269,6 @@ $countries = $ideaManager->getCountries();
             </div>
 
             <div class="glass-effect rounded-lg p-6 text-center">
-                <div class="text-3xl mb-4">👨‍💼</div>
                 <h3 class="text-lg font-semibold text-white mb-3">Team Member</h3>
                 <p class="text-gray-300 text-sm">
                     Join as an employee or key team member to help execute the business vision.
@@ -285,7 +276,6 @@ $countries = $ideaManager->getCountries();
             </div>
 
             <div class="glass-effect rounded-lg p-6 text-center">
-                <div class="text-3xl mb-4">🛠️</div>
                 <h3 class="text-lg font-semibold text-white mb-3">Freelancer</h3>
                 <p class="text-gray-300 text-sm">
                     Contribute specific skills or services on a project basis to help ideas come to life.
@@ -298,18 +288,17 @@ $countries = $ideaManager->getCountries();
 <!-- CTA Section -->
 <section class="py-20 bg-gradient-to-r from-green-600/20 to-blue-600/20">
     <div class="container mx-auto px-4 text-center">
-        <h2 class="text-4xl font-bold text-white mb-4">Ready to Go Global?</h2>
+        <h2 class="text-4xl font-bold text-white mb-4">Ready to validate something real?</h2>
         <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">
-            Join our global community of entrepreneurs. Whether you're looking for co-founders, 
-            partners, or just want to connect with like-minded people worldwide.
+            Create a profile, find a report with a clear next test, and collaborate around evidence instead of hype.
         </p>
         
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <button class="btn btn-primary">
-                🌍 Create Profile
+                Create Profile
             </button>
             <a href="?page=showcase" class="btn btn-secondary">
-                💡 Browse Ideas
+                Browse Reports
             </a>
         </div>
     </div>
